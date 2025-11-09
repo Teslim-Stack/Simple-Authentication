@@ -1,0 +1,9 @@
+.env
+backend/config
+backend/controllers/cloudinary-controller.js
+backend/controllers/multer-controller.js
+backend/middlewares/image-middleware.js
+backend/models/images.js
+backend/routes/image-route.js
+backend/uploads
+node_modules

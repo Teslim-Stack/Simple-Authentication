@@ -1,0 +1,267 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: roboto, sans-serif;
+}
+body{
+    background-color: #0093FF;
+    padding-top: 60px;
+    padding-bottom: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-wrapper{
+    background-color: #FFFFFF;
+    width: 70%;
+    border-radius: 10px;
+    max-width: 340px;
+    overflow: hidden;
+}
+
+.form{
+    width: 85%;
+    margin: auto;
+    padding: 35px 0;
+}
+#update-form, #login-form, #register-form{
+    position: relative;
+}
+.top-section h1{
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.top-section p{
+    color: grey;
+    font-size: 18px;
+   
+}
+
+.middle-section{
+    margin-top: 30px;
+    position: relative;
+}
+
+.text-input, .email-input, .password-input{
+    background: rgba(217, 224, 240, 0.5);
+    border: none;
+    border-radius: 3px;
+    width: 100%;
+    height: 40px;
+    margin-bottom: 15px;
+    padding: 0px 15px;
+    max-width: 280px;
+}
+
+.middle-section input:focus{
+    outline: none;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+}
+
+.div-middle-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.login-button, .register-button, .update-button{
+    background-color: #29A4FF;
+    color: white;
+    font-weight: bold;
+    padding: 8px 27px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+}
+
+.button-active{
+    display: inline;
+    
+}
+
+.button-disabled{
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.update-button-loading, .login-button-loading, .register-button-loading{
+    padding-left: 10px;
+    pointer-events: none;
+}
+
+.login-button:hover, .update-button:hover, .register-button:hover{
+    box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.eye{
+    position: absolute;
+    right: 15px;
+    color: black;
+    bottom: 58px;
+    visibility: hidden;
+    cursor: pointer;
+}
+
+.eye-visible{
+    visibility: visible;
+}
+.lower-section{
+    margin-top: 35px;
+}
+.login-option, .register-option{
+    margin-bottom: 20px;
+}
+
+.social-login-options, .social-register-options{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 95%;
+    gap: 8px;
+    margin-bottom: 35px;
+
+}
+
+i{
+    color: white;
+    font-size: 18px;
+}
+
+.facebook, .google, .linkedin{
+    display: flex;
+    padding: 5px;
+    gap: 3px;
+    align-items: center;
+    background: rgb(247, 247, 247);
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 3px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+.facebook i{
+    color: rgb(59, 85, 152);
+}
+
+.google i{
+    color: rgb(221, 75, 57);
+}
+
+.linkedin i{
+    color: rgb(0, 123, 187);
+}
+
+.register-link, .login-link, .forget-password, .login-link i{
+    color: rgb(0, 123, 187);
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.login-link i{
+    color: rgb(0, 123, 187);
+    font-size: 15px;
+}
+
+.register-link:hover, .login-link:hover, .forget-password:hover{
+    text-decoration: underline;
+}
+
+.notification{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background-color: #837e7c;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    visibility: hidden;
+    transform: translateY(-62px);
+}
+
+.notification-visible{
+    animation: slide-in-out 5s ease-in-out;
+}
+
+.loader{
+    color: white;
+    margin-right: 2px;
+    animation: spin 5s ease-in-out 0.1s infinite;
+    display: none;
+}
+
+.loader-active{
+    display: inline-block;
+}
+
+.loading-bar, .progress-bar{
+    background-color: white;
+    width: 100%;
+    height: 3px;
+    border-radius: 5px;
+    margin-top: 5px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+}
+.progress-bar{
+    width: 0%;
+}
+.success-bar{
+    background-color: #4CAF50;
+    animation: progress 3.5s linear;
+    animation-delay: 0.2s;
+}
+
+.failed-bar{
+    background-color: red;
+    animation: progress 3.5s linear;
+    animation-delay: 0.3s;
+}
+
+@keyframes progress {
+    0%{
+        width: 100%;
+    } 
+    
+    100%{
+        width: 0%;
+    }
+}
+
+@keyframes slide-in-out {
+    0%{
+        transform: translateY(-62px);
+        opacity: 0;
+    }
+
+    20%{
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+
+    80%{
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    100%{
+        transform: translateY(-62px);
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+@keyframes spin {
+    from{
+        transform: rotate(0deg);
+    }
+
+    to{
+        transform: rotate(360deg);
+    }
+    
+}

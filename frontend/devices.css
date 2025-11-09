@@ -1,0 +1,41 @@
+@media  (max-width: 418px) {
+    .social-login-options{
+        margin-left: auto;
+        margin-right: auto;
+        justify-content: space-between;
+    }
+
+    .div-middle-section{
+        flex-direction: column;
+        align-items: start;
+        gap: 12px;
+    }
+    
+    .js-button-active{
+        width: 100%;
+    }
+
+    .login-button, .register-button, .update-button{
+        width: 100%;
+    }
+
+    .facebook p, .google p, .linkedin p{
+        display: none;
+    }
+
+    .facebook, .google, .linkedin{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 30px;
+        height: 30px;
+        border-radius: 15px;
+    }
+}
+
+@media (max-width: 200px) {
+    .form-wrapper{
+        width: 90%;
+    }
+    
+}

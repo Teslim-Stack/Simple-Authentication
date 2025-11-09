@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="devices.css">
+</head>
+<body>
+    <div class="form-wrapper">
+
+        <div class="form" id="register-form">
+
+            <div class="top-section">
+                <h1>Register new account</h1>
+                <p>Access to the most powerful tool in the entire design and web industry.</p>
+            </div>
+
+            <form class="middle-section">
+                <input type="text" name = 'username' class="text-input js-username" placeholder="Username">
+                <input type="email" name = 'email' class="email-input js-email" placeholder="E-mail Address">
+                <input type="password" name = 'password' class="password-input js-password-input" placeholder="Password">
+                <i class="fa-solid fa-eye eye js-eye"></i>
+                <div class="js-button-active">
+                    <button class="register-button js-register"> <i class="loader js-loader fa-solid fa-gear"></i> Register</button>
+                </div>
+            </form>
+
+            <div class="lower-section">
+                <p class="register-option">Or register with</p>
+                <div class="social-register-options">
+                    <div class="facebook">
+                        <i class="fa-brands fa-facebook"></i>
+                        <p>Facebook</p>
+                    </div>
+                    <div class="google">
+                        <i class="fa-brands fa-google"></i>
+                        <p>Google</p>
+                    </div>
+                    <div class="linkedin">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <p>Linkedin</p> 
+                    </div>
+                </div>
+
+                <a href="login.html" class="login-link">Login to account</a>
+            </div>
+            <div class="notification js-notification">
+                <p class="js-message"></p>
+                <div class="loading-bar">
+                    <div class="progress-bar js-progress-bar "></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="index.js"></script>
+    
+</body>
+</html>
